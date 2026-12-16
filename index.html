@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verve and Vibe — Luxury Framed Wall Art</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Announcement Bar -->
+    <div class="announcement" id="announcementText">
+      Flat 20% off on orders above ₹9,999 – use code SALE20
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container header-inner">
+        <a href="#" class="logo">
+          <span class="brand-wordmark">Verve <span>&amp;</span> Vibe</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#collections">Collections</a>
+          <a href="#catalog">Bestsellers</a>
+          <a href="#why-us">Why Verve and Vibe</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="cart-btn" onclick="openCart()">
+            <span>Cart</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1600&q=80"
+        alt="Luxury Framed Wall Art"
+      />
+      <div class="hero-overlay">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-eyebrow">Handcrafted in Mumbai · Ready to Hang</div>
+            <h1>Curated Wall Art for Modern Indian Homes</h1>
+            <p>
+              Museum-grade prints, handpainted Pichwai originals, and bespoke
+              floating canvases delivered across India in 7–10 days.
+            </p>
+            <div class="hero-actions">
+              <a href="#catalog" class="btn btn-light">Explore Bestsellers</a>
+              <a href="#collections" class="btn" style="background: transparent; border-color: #fff;">
+                Browse Collections
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span>🚚</span>
+          <strong>Free shipping</strong>
+          <small>Delivered in 7–10 days</small>
+        </div>
+        <div class="trust-item">
+          <span>🖼</span>
+          <strong>Handcrafted frames</strong>
+          <small>Ready to hang</small>
+        </div>
+        <div class="trust-item">
+          <span>🛡</span>
+          <strong>10-year warranty</strong>
+          <small>Free replacement on quality issues</small>
+        </div>
+        <div class="trust-item">
+          <span>💳</span>
+          <strong>Pay online, save 5%</strong>
+          <small>COD also available</small>
+        </div>
+        <div class="trust-item">
+          <span>📸</span>
+          <strong>Try before you buy</strong>
+          <small>Send wall photo on WhatsApp</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Collections Bento -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Explore the Collections</h2>
+            <p>
+              From timeless Raja Ravi Varma heritage to contemporary abstracts
+              and handpainted Pichwai art.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <a href="#catalog" class="bento-card large">
+            <img
+              src="https://images.unsplash.com/photo-1577083552431-6e5fd01988ec?auto=format&fit=crop&w=900&q=80"
+              alt="Timeless Classic Art"
+            />
+            <div class="bento-label">
+              <h3>Timeless Classic Art</h3>
+              <span>Iconic masterworks &amp; heritage prints</span>
+            </div>
+          </a>
+
+          <a href="#catalog" class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=700&q=80"
+              alt="Handpainted Art"
+            />
+            <div class="bento-label">
+              <h3>Handpainted Art</h3>
+              <span>Original Pichwai on cloth</span>
+            </div>
+          </a>
+
+          <a href="#catalog" class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1549887534-1541e9326642?auto=format&fit=crop&w=700&q=80"
+              alt="Pop Culture"
+            />
+            <div class="bento-label">
+              <h3>Pop Culture</h3>
+              <span>Witty statement prints</span>
+            </div>
+          </a>
+
+          <a href="#catalog" class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1547826039-bfc35e0f1ea8?auto=format&fit=crop&w=700&q=80"
+              alt="Abstract Art"
+            />
+            <div class="bento-label">
+              <h3>Abstract Art</h3>
+              <span>Modern architectural tones</span>
+            </div>
+          </a>
+
+          <a href="#catalog" class="bento-card">
+            <img
+              src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80"
+              alt="Verve & Vibe Originals"
+            />
+            <div class="bento-label">
+              <h3>Verve &amp; Vibe Originals</h3>
+              <span>Exclusive curated editions</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Catalog with Interactive Filters -->
+    <section class="section section-cream" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Curated Showcase</h2>
+            <p>Filter by collection and click Quick View to preview sizes &amp; framing.</p>
+          </div>
+          <div class="filter-pills">
+            <button class="pill active" onclick="filterCategory('All', this)">All</button>
+            <button class="pill" onclick="filterCategory('Bestsellers', this)">Bestsellers</button>
+            <button class="pill" onclick="filterCategory('Pichwai Art', this)">Pichwai Art</button>
+            <button class="pill" onclick="filterCategory('Royal Atelier', this)">Royal Atelier</button>
+            <button class="pill" onclick="filterCategory('Abstracts', this)">Abstracts</button>
+            <button class="pill" onclick="filterCategory('Pop Culture', this)">Pop Culture</button>
+            <button class="pill" onclick="filterCategory('Sets', this)">Sets</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Worry-Free Shopping -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Worry-Free Shopping</h2>
+            <p>There are no bad decisions with us. Shop with 100% certainty and confidence.</p>
+          </div>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📸</div>
+            <h3>Try Before You Buy</h3>
+            <p>Send us a photo of your wall and we’ll send a realistic mockup with the frame on it.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>100% Quality Guarantee</h3>
+            <p>10-year print &amp; frame warranty with free replacement on any quality issue.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Pay Online &amp; Save 5%</h3>
+            <p>Instant extra 5% savings on UPI/cards. Cash on Delivery also available.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>Speak To Us</h3>
+            <p>No call centers. Every query is handled directly by our Mumbai studio team.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section-cream" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Loved by Indian Homes</h2>
+            <p>4.9 ★ average rating across verified homeowners, architects &amp; interior designers.</p>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “I couldn't be happier with my recent purchase of four paintings!
+              The quality and pricing give incredible value for money, and delivery
+              exceeded expectations.”
+            </p>
+            <div class="review-author">— Hemant Dham · Verified Buyer</div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “They really helped me decide on the right frame by sending me
+              mockups of how it would look on my wall, which was super helpful.”
+            </p>
+            <div class="review-author">— Anupriya · Verified Buyer</div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              “The best place to get high quality handcrafted frames. Their
+              collection of heritage and modern art is amazing.”
+            </p>
+            <div class="review-author">— Ashna Singhania · Verified Buyer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div style="margin-bottom: 14px">
+              <span class="brand-wordmark">Verve <span>&amp;</span> Vibe</span>
+            </div>
+            <p style="font-size: 13.5px; color: #6b6560; max-width: 280px">
+              Curated luxury framed wall art and bespoke paintings delivered
+              across India in 7–10 days.
+            </p>
+          </div>
+
+          <div>
+            <h4>Categories</h4>
+            <ul>
+              <li><a href="#catalog">Bestsellers</a></li>
+              <li><a href="#catalog">Royal Atelier</a></li>
+              <li><a href="#catalog">Handpainted Pichwai</a></li>
+              <li><a href="#catalog">Abstract Art</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Client Services</h4>
+            <ul>
+              <li><a href="#why-us">Try Before You Buy</a></li>
+              <li><a href="#why-us">10-Year Warranty</a></li>
+              <li><a href="#reviews">Customer Reviews</a></li>
+              <li><a href="#contact">Trade &amp; Architects</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Contact Studio</h4>
+            <ul>
+              <li>Email: hello@verveandvibe.com</li>
+              <li>Phone / WhatsApp: +91 9769733134</li>
+              <li>Malad West, Mumbai, Maharashtra 400064</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Verve and Vibe · Static Client Presentation</span>
+          <span>UPI · Cards · NetBanking · COD Available</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="backdrop" id="quickViewBackdrop" onclick="if(event.target===this) closeQuickView()">
+      <div class="modal">
+        <button class="modal-close" onclick="closeQuickView()">✕</button>
+        <div class="modal-img">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="product-cat" id="modalCat"></span>
+          <h3 id="modalTitle" style="font-size: 21px"></h3>
+          <div id="modalPrice" style="font-size: 20px; font-weight: 700; color: #8e402b"></div>
+          <p id="modalDesc" style="font-size: 13.5px; color: #555"></p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+            <div>
+              <label style="font-size: 11px; font-weight: 600; display: block; margin-bottom: 4px">SIZE</label>
+              <select id="modalSize" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #ccc">
+                <option>M (11×14 in) ★ Popular</option>
+                <option>L (16×20 in)</option>
+                <option>XL (18×24 in)</option>
+                <option>XXL (24×36 in)</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size: 11px; font-weight: 600; display: block; margin-bottom: 4px">FRAME</label>
+              <select id="modalFrame" style="width: 100%; height: 38px; padding: 0 8px; border: 1px solid #ccc">
+                <option>Frame - Wooden ★</option>
+                <option>Frame - Black</option>
+                <option>Metal - Gold</option>
+                <option>Rolled Art</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn" onclick="addToCartFromModal()" style="margin-top: auto">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-out Cart Drawer -->
+    <div class="drawer-backdrop" id="cartBackdrop" onclick="if(event.target===this) closeCart()">
+      <div class="drawer">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 12px">
+          <h3>Your Cart</h3>
+          <button onclick="closeCart()" style="border: none; background: none; font-size: 18px; cursor: pointer">✕</button>
+        </div>
+        <div class="drawer-items" id="cartItems"></div>
+        <div style="border-top: 1px solid #eee; padding-top: 14px">
+          <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 12px">
+            <span>Estimated Total</span>
+            <span id="cartTotal">Rs. 0</span>
+          </div>
+          <button class="btn" style="width: 100%" onclick="alert('Demo checkout: Ready to connect to your payment gateway!')">
+            Proceed to Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <a
+      class="wa-float"
+      href="https://wa.me/919769733134?text=Hi%2C%20I%27d%20like%20to%20see%20how%20a%20frame%20looks%20on%20my%20wall"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      💬 Try on Wall / WhatsApp
+    </a>
+
+    <script src="app.js"></script>
+  </body>
+</html>
